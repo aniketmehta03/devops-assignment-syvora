@@ -2,6 +2,27 @@
 
 This project demonstrates a full-stack DevOps workflow using AWS infrastructure, Kubernetes, Terraform, Docker, and a Node.js REST API. It is structured to be production-ready and easily extensible for cloud-native deployments.
 
+## Live Application Endpoint
+
+Your application is deployed and accessible at:
+
+**http://a3e37051cd66b4316b136da20dae7093-1957924916.ap-south-1.elb.amazonaws.com**
+
+### Example API Usage
+
+**Create a message:**
+```sh
+curl -X POST -H "Content-Type:application/json" http://a3e37051cd66b4316b136da20dae7093-1957924916.ap-south-1.elb.amazonaws.com/messages -d '{"text":"Hi again, World"}'
+```
+
+**Delete a message:**
+```sh
+curl -X DELETE -H "Content-Type:application/json" http://a3e37051cd66b4316b136da20dae7093-1957924916.ap-south-1.elb.amazonaws.com/messages/1
+```
+
+---
+
+
 ## Project Structure
 
 ```
