@@ -4,6 +4,8 @@ metadata:
   name: {{ include "node-api.fullname" . }}
   labels:
     app: {{ include "node-api.name" . }}
+  annotations:
+    service.beta.kubernetes.io/aws-load-balancer-security-groups: sg-002cd40dbf810a90c
 spec:
   type: {{ .Values.service.type }}
   ports:
